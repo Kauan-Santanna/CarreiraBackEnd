@@ -1,4 +1,4 @@
-eventos_registrados = ["Encerramento", "Palestra 3", "Palestra 2", "Abertura"]
-
-eventos_registrados.reverse()
-print(f"Ordem corrigida: {eventos_registrados}")
+pedidos = input("Pedidos feitos (separados por vírgula): ").split(", ")
+pedidos.pop()
+print("Pedidos finais:")
+print(pedidos)

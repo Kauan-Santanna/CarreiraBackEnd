@@ -1,6 +1,13 @@
-convidados = ["Ana", "Pedro", "Carlos"]
-print(f"Lista atual de convidados: {convidados}")
-novo_convidado = input("Digite o nome do novo convidado: ")
-posicao = int(input("Digite a posição na qual deseja inserir o convidado: "))
-convidados.insert(posicao - 1, novo_convidado)
-print(f"Lista atualizada de convidados: {convidados}")
+resultados = ["Ana", "Carlos", "Pedro"]
+print(f"Lista original: {resultados}")
+
+erro = input("Digite o nome incorreto: ")
+if erro in resultados:
+    correto = input("Digite o nome correto: ")
+    posicao = resultados.index(erro)
+    resultados.remove(erro)
+    resultados.insert(posicao, correto)
+    print(f"O nome {erro} foi substituído por {correto}.")
+    print(f"Lista atualizada: {resultados}")
+else:
+    print("Nome não encontrado.")
